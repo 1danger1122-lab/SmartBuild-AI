@@ -16,7 +16,7 @@ st.set_page_config(
 # Groq API Configuration
 api_key = os.getenv("GROQ_API_KEY")
 
-MODEL_NAME = "llama-3.3-70b-versatile"
+model_name = "openai/gpt-oss-120b"
 
 st.title("🏗️ SmartBuild AI")
 st.subheader("Your Intelligent Construction & Engineering Assistant")
